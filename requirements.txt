@@ -1,0 +1,9 @@
+gymnasium
+text-flappy-bird-gym @ git+https://gitlab-research.centralesupelec.fr/stergios.christodoulidis/text-flappy-bird-gym.git
+numpy
+matplotlib
+scipy
+pyyaml
+tqdm
+torch
+pandas

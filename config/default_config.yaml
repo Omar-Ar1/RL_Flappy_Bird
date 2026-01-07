@@ -1,0 +1,19 @@
+# Environment Parameters
+height: 15
+width: 20
+pipe_gap: 4
+
+# Agent Parameters (Global)
+n_episodes: 1000
+epsilon: 0.1
+gamma: 0.99
+
+# SARSA Specific
+lambda_param: 0.9
+alpha: 0.001
+
+# Training Orchestration
+agent_type: "mc"  # "mc" or "sarsa"
+save_path: "models/agent.pkl"
+results_dir: "results"
+plot_results: true
