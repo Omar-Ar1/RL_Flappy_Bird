@@ -65,7 +65,3 @@ Evaluate a trained model's performance:
 ```bash
 python evaluate.py --model models/agent.pkl
 ```
-
----
-
-*This project was developed to showcase the intersection of Reinforcement Learning fundamentals and robust Software Engineering practices.*
